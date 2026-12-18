@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Your Business App with AI — No Coding Required</title>
+<meta name="description" content="A 43-page practical guide with copy-paste prompts: from idea to a working business app with customers, bookings and payments. By Hami Marllus, tattoo artist since 2017. US$ 19 launch price, 7-day guarantee.">
+<meta property="og:title" content="Build Your Business App with AI — No Coding Required">
+<meta property="og:description" content="A tattoo artist built his studio app — and then a SaaS other studios pay for — just by talking to AI. Learn the same path in 43 pages, with copy-paste prompts.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="cover-en-01.png">
+<link rel="icon" href="cover-en-01.png">
+<style>
+  :root{
+    --preto:#111111;
+    --branco:#ffffff;
+    --laranja:#f26a1b;
+    --cinza:#555555;
+    --linha:#e5e5e5;
+    --fundo:#fafafa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--preto);
+    background:var(--branco);
+    line-height:1.6;
+    font-size:17px;
+  }
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .estreito{max-width:760px;margin:0 auto;padding:0 20px}
+
+  .topo{background:var(--preto);color:var(--branco);padding:14px 0}
+  .topo .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .topo strong{font-size:15px;letter-spacing:.02em}
+  .topo span{color:#cccccc;font-size:14px}
+
+  .hero{background:var(--preto);color:var(--branco);padding:48px 0 56px}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
+  .selo{
+    display:inline-block;color:var(--laranja);font-weight:700;font-size:13px;
+    letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;
+  }
+  h1{font-size:44px;line-height:1.12;letter-spacing:-.01em;margin-bottom:18px}
+  h1 em{font-style:normal;color:var(--laranja)}
+  .hero p.lead{font-size:19px;color:#e8e8e8;margin-bottom:26px;max-width:34em}
+  .preco-linha{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+  .preco{font-size:40px;font-weight:800}
+  .preco-antigo{color:#999999;text-decoration:line-through;font-size:20px}
+  .preco-nota{color:#cccccc;font-size:14px}
+  .btn{
+    display:inline-block;background:var(--laranja);color:var(--branco);
+    font-weight:700;font-size:18px;text-decoration:none;
+    padding:16px 30px;border-radius:8px;
+  }
+  .btn:hover{background:#d95a12}
+  .btn-nota{display:block;color:#bbbbbb;font-size:14px;margin-top:12px}
+  .hero img.capa{
+    width:100%;max-width:340px;display:block;margin:0 auto;
+    border-radius:6px;box-shadow:0 18px 44px rgba(0,0,0,.55);
+  }
+
+  section{padding:56px 0}
+  section.fundo{background:var(--fundo)}
+  h2{font-size:30px;line-height:1.2;margin-bottom:18px;letter-spacing:-.01em}
+  p{margin-bottom:16px}
+  p:last-child{margin-bottom:0}
+  .destaque{font-size:21px;font-weight:700;line-height:1.4}
+
+  ol.capitulos{list-style:none;counter-reset:cap;margin-top:8px}
+  ol.capitulos li{
+    counter-increment:cap;
+    padding:14px 0 14px 56px;position:relative;
+    border-bottom:1px solid var(--linha);
+  }
+  ol.capitulos li:last-child{border-bottom:none}
+  ol.capitulos li::before{
+    content:counter(cap);
+    position:absolute;left:0;top:12px;
+    width:36px;height:36px;border-radius:50%;
+    background:var(--preto);color:var(--branco);
+    font-weight:800;font-size:16px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  ol.capitulos strong{display:block;font-size:18px}
+  ol.capitulos span{color:var(--cinza)}
+
+  ul.simples{list-style:none;margin-top:4px}
+  ul.simples li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--linha)}
+  ul.simples li:last-child{border-bottom:none}
+  ul.simples li::before{
+    content:"✓";position:absolute;left:2px;top:8px;
+    color:var(--laranja);font-weight:800;
+  }
+  ul.simples.nao li::before{content:"✕";color:#999999}
+
+  .duas-colunas{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  .duas-colunas h3{font-size:20px;margin-bottom:10px}
+
+  .aviso{
+    border-left:4px solid var(--laranja);
+    padding:4px 0 4px 18px;margin-top:6px;
+  }
+  .aviso li{margin-bottom:10px}
+  .aviso ul{padding-left:18px}
+
+  .oferta{background:var(--preto);color:var(--branco);text-align:center;padding:64px 0}
+  .oferta h2{color:var(--branco)}
+  .oferta .preco{font-size:56px}
+  .oferta p{color:#dddddd;max-width:36em;margin-left:auto;margin-right:auto}
+  .oferta .garantia{margin-top:26px;font-size:16px;color:#ffffff}
+  .oferta .garantia strong{color:var(--laranja)}
+
+  details{border-bottom:1px solid var(--linha);padding:16px 0}
+  summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--laranja);font-weight:800}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:10px;color:#333333}
+
+  footer{background:var(--preto);color:#aaaaaa;padding:28px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer strong{color:var(--branco)}
+
+  @media (max-width:760px){
+    body{font-size:16px}
+    h1{font-size:33px}
+    h2{font-size:25px}
+    .hero{padding:36px 0 44px}
+    .hero-grid{grid-template-columns:1fr;gap:32px}
+    .hero img.capa{max-width:280px}
+    .duas-colunas{grid-template-columns:1fr;gap:32px}
+    section{padding:44px 0}
+    .btn{display:block;text-align:center}
+    .oferta .preco{font-size:46px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <strong>Hami Marllus</strong>
+    <span>Practical guide in PDF · 43 pages · copy-paste prompts</span>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="selo">For small business owners</span>
+      <h1>Build your business app with AI — <em>no coding required</em></h1>
+      <p class="lead">A tattoo artist built his studio app — wallet, installments, bookings, loyalty ranking — and then a SaaS other studios pay for, just by talking to AI. This 43-page practical guide shows you the exact path for your own business, with copy-paste prompts. No coding. No income promises. Real mistakes included.</p>
+      <div class="preco-linha">
+        <span class="preco">US$ 19</span>
+        <span class="preco-nota">launch price · one-time payment</span>
+      </div>
+      <a class="btn" data-checkout href="https://pay.kiwify.com/hExD62Q">Get the guide for US$ 19</a>
+      <span class="btn-nota">Instant digital delivery · 7-day guarantee</span>
+    </div>
+    <div>
+      <img class="capa" src="cover-en-01.png" alt="Cover of Build Your Business App with AI, by Hami Marllus">
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="estreito">
+    <p class="destaque">Your business runs on chat messages, screenshots and memory. This guide turns that chaos into an app your customers open on their phones.</p>
+  </div>
+</section>
+
+<section class="fundo">
+  <div class="estreito">
+    <h2>The story behind the guide</h2>
+    <p><strong>I am a tattoo artist. I built two apps by talking to AI.</strong></p>
+    <p>My name is Hami Marllus, a professional tattoo artist since 2017, specializing in realism. I was never a programmer. My business lived inside chat apps: quotes, bookings, deposits, payment screenshots, customers asking "how much is left to finish my sleeve?"</p>
+    <p>One day I got tired of answering the same thing fifty times and tracking payments in notebooks and spreadsheets. I started talking to Muse and, piece by piece, my studio app was born: customers register, save money in a wallet toward their next session, pay installments inside the app, see their bookings, earn points and climb a loyalty ranking. I see everything in one dashboard: who paid, who owes, who disappeared.</p>
+    <p>When other tattoo artists saw it, they asked for one of their own. So the app became a product: InkVault, a system any studio can subscribe to, with its own branding, a free trial and online payments. That is the same path you will walk here: first solve your own problem, then — if you want — sell the solution.</p>
+    <p>No easy-money promise: this is a working method, with costs and limits stated up front, and the mistakes I made so you do not repeat them.</p>
+  </div>
+</section>
+
+<section>
+  <div class="estreito">
+    <h2>What you will learn</h2>
+    <ol class="capitulos">
+      <li><strong>The idea: your first app, small and useful</strong><span>Pick a version 1 you can actually finish.</span></li>
+      <li><strong>Setting up: Muse and asking the right way</strong><span>The plan-approve-build method: plan first, approve, then build.</span></li>
+      <li><strong>Business rules before screens</strong><span>Customer, price and payment rules before any visual design.</span></li>
+      <li><strong>Building the app: screens, dashboard, ready prompts</strong><span>Customer screens and the owner dashboard, with copy-paste prompts.</span></li>
+      <li><strong>Real payments: manual proof and instant checkout</strong><span>Stripe and Paddle for USD and international sales, Mercado Pago and Pix for Latin America, manual payment with proof anywhere.</span></li>
+      <li><strong>Publishing: domain, hosting and checking it live</strong><span>Backup before every version and live verification after.</span></li>
+      <li><strong>Security and privacy: protecting you and your customer</strong><span>Passwords, customer data, terms and privacy pages without the headache.</span></li>
+      <li><strong>Turning it into a product other businesses pay for</strong><span>Accounts per business, free trial with limits, pricing per customer.</span></li>
+      <li><strong>Final checklist, prompt library and common mistakes</strong><span>A copy-paste prompt library and a table of real mistakes, with the rule that prevents each one.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="fundo">
+  <div class="estreito">
+    <h2>What you get</h2>
+    <ul class="simples">
+      <li>The complete 43-page guide in PDF, direct and practical.</li>
+      <li>Copy-paste prompts you adapt to your own business.</li>
+      <li>A final publishing and security checklist.</li>
+      <li>A short practical exercise at the end of every chapter.</li>
+      <li>Instant digital delivery after payment confirmation.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duas-colunas">
+    <div>
+      <h3>Who this is for</h3>
+      <ul class="simples">
+        <li>Business owners who want to organize customers, bookings and payments.</li>
+        <li>Freelancers and service providers.</li>
+        <li>People who never programmed but can explain their own business.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Who this is not for</h3>
+      <ul class="simples nao">
+        <li>Anyone looking for guaranteed income or results without work.</li>
+        <li>Anyone unwilling to review and approve each step of the app.</li>
+        <li>Anyone who needs a huge, complex system right away.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="fundo">
+  <div class="estreito">
+    <h2>Honest requirements, before you buy</h2>
+    <div class="aviso">
+      <ul>
+        <li>You need your own Muse subscription to build the app. <strong>It is not included in this guide.</strong></li>
+        <li>Budget also for a domain, hosting and normal payment-provider fees when you launch.</li>
+        <li>This guide teaches the process; it does not promise revenue or customers.</li>
+        <li>The result depends on you applying, reviewing and testing each step.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="oferta">
+  <div class="estreito">
+    <h2>Start with chapter 1</h2>
+    <p>Your business already has the rules. What is missing is turning those rules into an app. Pick the smallest useful version and build it by talking to AI, one approved piece at a time.</p>
+    <div class="preco-linha" style="justify-content:center;margin-top:24px">
+      <span class="preco">US$ 19</span>
+    </div>
+    <p>Launch price, one-time payment. No subscription for this product.</p>
+    <p style="margin-top:24px">
+      <a class="btn" data-checkout href="https://pay.kiwify.com/hExD62Q">Get the guide for US$ 19</a>
+    </p>
+    <p class="garantia"><strong>7-day guarantee.</strong> If the guide is not for you, request a refund within 7 days of purchase through the platform.</p>
+  </div>
+</div>
+
+<section>
+  <div class="estreito">
+    <h2>Frequently asked questions</h2>
+
+    <details>
+      <summary>Do I need to know how to code?</summary>
+      <p>No. You explain your business in plain language and use the copy-paste prompts. The guide trains exactly that skill.</p>
+    </details>
+
+    <details>
+      <summary>What kind of app will I build?</summary>
+      <p>A web app that opens in the phone browser — no app-store approval. Customer login, balance or bookings, payments, history, and an owner dashboard.</p>
+    </details>
+
+    <details>
+      <summary>Is a Muse subscription included?</summary>
+      <p>No. You use your own subscription. Domain, hosting and payment fees are also yours; the guide states these costs up front.</p>
+    </details>
+
+    <details>
+      <summary>Does it work outside Brazil / in my country?</summary>
+      <p>Yes. Payments are covered by country: Stripe and Paddle for USD and international sales, Mercado Pago and Pix for Latin America, manual payment with proof anywhere.</p>
+    </details>
+
+    <details>
+      <summary>Will this make me money?</summary>
+      <p>No guide can promise that, and this one does not. It gives you a working tool and the method; selling remains your craft.</p>
+    </details>
+
+    <details>
+      <summary>What if it is not for me?</summary>
+      <p>7-day guarantee through the platform where you bought it.</p>
+    </details>
+
+    <details>
+      <summary>Who wrote this?</summary>
+      <p>Hami Marllus, professional tattoo artist since 2017, creator of his studio app and of InkVault, a system other tattoo studios subscribe to.</p>
+    </details>
+
+    <p style="margin-top:36px;text-align:center">
+      <a class="btn" data-checkout href="https://pay.kiwify.com/hExD62Q">Get the guide for US$ 19</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><strong>Hami Marllus</strong> · Professional tattoo artist since 2017</span>
+    <span>Build Your Business App with AI · 43-page PDF guide</span>
+  </div>
+</footer>
+
+<script>
+  var CHECKOUT_URL = "https://pay.kiwify.com/hExD62Q";
+
+  document.querySelectorAll("[data-checkout]").forEach(function (button) {
+    button.href = CHECKOUT_URL;
+  });
+</script>
+
+</body>
+</html>
